@@ -1,0 +1,26 @@
+[package]
+name = "pql"
+version = "0.1.0"
+authors = ["threadexio"]
+edition = "2024"
+description = '''
+A SQL-like query language for Rust data structures, built from composable, iterator-style combinators.
+'''
+documentation = "https://docs.rs/pql"
+readme = "README.md"
+homepage = "https://git.31c0.org/threadexio/pql-rs"
+repository = "https://git.31c0.org/threadexio/pql-rs"
+license = "MIT"
+keywords = ["database", "no-std", "no_std", "sql", "data"]
+categories = ["data-structures", "database", "no-std"]
+
+[package.metadata.docs.rs]
+all-features = true
+rustc-args = ["--cfg", "pql_nightly"]
+rustdoc-args = ["--cfg", "pql_nightly"]
+
+[features]
+default = ["std"]
+
+std = ["alloc"]
+alloc = []
